@@ -1,0 +1,39 @@
+{
+  "resourceType": "Claim",
+  "id": "CLAIM001",
+  "status": "active",
+  "type": {
+    "text": "Professional"
+  },
+  "use": "claim",
+  "patient": {
+    "display": "DOE JOHN"
+  },
+  "insurer": {
+    "display": "UHC"
+  },
+  "total": {
+    "value": 32000,
+    "currency": "USD"
+  },
+  "item": [
+    {
+      "sequence": 1,
+      "productOrService": {
+        "text": "99213"
+      },
+      "net": {
+        "value": 5000
+      }
+    },
+    {
+      "sequence": 2,
+      "productOrService": {
+        "text": "99214"
+      },
+      "net": {
+        "value": 27000
+      }
+    }
+  ]
+}
